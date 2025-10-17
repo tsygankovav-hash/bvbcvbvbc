@@ -1,0 +1,110 @@
+  {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: gray;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+header {
+  background-color: black;
+  color: white;
+  padding: 20px 50px;
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav h1 {
+  font-size: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: lightgreen;
+}
+
+
+article {
+  width: 300px;
+  text-align: center;
+  color: white;
+  margin: 15px auto;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+img {
+  width: 250px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  border-radius: 12px;
+  background-color: green;
+  color: white;
+  cursor: pointer;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  box-shadow: 0 4px 10px rgba(0, 225, 150, 0.3);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: lightgreen;
+}
+
+
+.prompt {
+  background: linear-gradient(135deg, #ff0000, #000000);
+}
+
+.prompts {
+  background: linear-gradient(135deg, #ff00ff, #9370db);
+}
+
+.looks {
+  background: linear-gradient(135deg, #00ffff, #006666);
+}
+
+
+.baza {
+  background: linear-gradient(135deg, #0000cd, #191970);
+}
+
+.look {
+  background: linear-gradient(135deg, #ff4500, #ffae42);
+}
+
+.hood {
+  background: linear-gradient(135deg, #4b0082, #8a2be2);
+}
+
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  width: 100%;
+  font-size: 16px;
+  margin-top: 30px;
+  line-height: 1.6;
+}
